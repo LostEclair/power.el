@@ -1,0 +1,7 @@
+#+TITLE: power.el, power profile switching inside gnu emacs
+
+for documentation, please either read sorce code (it's very small, trust me it does not bite), or install and =C-h f= and stuff.
+
+commands: =power=, =power-set-plan=.
+
+i added support for =powerprofilesctl=, but with patching (i made it extendable) you can add any backend you want.
